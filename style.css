@@ -1,0 +1,217 @@
+:root {
+  --ink: #1f2933;
+  --muted: #5b6b7b;
+  --accent: #8a3033;
+  --accent-soft: #f6ecec;
+  --rule: #e3e8ee;
+  --bg: #fbfbf9;
+  --card: #ffffff;
+  --max: 1060px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+
+body {
+  margin: 0;
+  font-family: "Charter", "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+  font-size: 17px;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- top nav ---------- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 251, 249, 0.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+}
+nav .inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1.4rem;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+}
+nav .brand { font-weight: 700; font-size: 0.95rem; margin-right: auto; color: var(--ink); }
+nav a { color: var(--muted); }
+nav a:hover { color: var(--accent); text-decoration: none; }
+
+/* ---------- header ---------- */
+header.hero {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2.25rem;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+header.hero img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 14px rgba(31, 41, 51, 0.16);
+}
+header.hero h1 {
+  margin: 0 0 0.35rem;
+  font-size: 2.1rem;
+  line-height: 1.15;
+}
+header.hero .role {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 0 0 1rem;
+}
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.3rem;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.88rem;
+  color: var(--muted);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.cv-btn {
+  display: inline-block;
+  margin-top: 1.1rem;
+  padding: 0.45rem 1.05rem;
+  background: var(--accent);
+  color: #fff !important;
+  border-radius: 5px;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.cv-btn:hover { text-decoration: none; filter: brightness(1.12); }
+
+/* ---------- sections ---------- */
+main { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem 4rem; }
+
+section { margin-top: 2.6rem; }
+
+h2 {
+  font-size: 1.32rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--accent);
+  display: block;
+}
+h2 .kicker { color: var(--accent); }
+
+/* timeline entries (appointments, education, service) */
+.entry {
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 1.4rem;
+  padding: 0.5rem 0;
+}
+.entry + .entry { border-top: 1px dashed var(--rule); }
+.entry .when {
+  color: var(--muted);
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.84rem;
+  padding-top: 0.2rem;
+  white-space: nowrap;
+}
+.entry .what strong { display: block; }
+.entry .what .org { color: var(--muted); font-size: 0.95rem; }
+
+/* research interests chips */
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+.chips li {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* grants */
+.grant { padding: 0.65rem 0; }
+.grant + .grant { border-top: 1px dashed var(--rule); }
+.grant .role-tag {
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 4px;
+  padding: 0.14rem 0.5rem;
+  margin-right: 0.5rem;
+  white-space: nowrap;
+}
+.grant .role-tag.copi { background: var(--muted); }
+.grant .meta { color: var(--muted); font-size: 0.92rem; }
+
+/* publications */
+.pub-type {
+  font-size: 1.08rem;
+  margin: 1.8rem 0 0.4rem;
+}
+.pub-type .count { color: var(--muted); font-weight: normal; font-size: 0.9rem; }
+.pub-year {
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 1.15rem 0 0.3rem;
+}
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub-list li {
+  padding: 0.55rem 0.9rem;
+  margin: 0.35rem 0;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+}
+.pub-title { font-weight: 600; }
+.pub-authors { font-size: 0.92rem; color: var(--muted); }
+.pub-authors strong { color: var(--ink); }
+.pub-venue { font-size: 0.92rem; color: var(--muted); }
+.pub-link {
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+footer {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.84rem;
+  text-align: center;
+  padding: 1.6rem 1rem 2.2rem;
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (max-width: 700px) {
+  header.hero { grid-template-columns: 1fr; text-align: center; gap: 1.25rem; }
+  header.hero img { margin: 0 auto; width: 150px; height: 150px; }
+  .contact { justify-content: center; }
+  .entry { grid-template-columns: 1fr; gap: 0.15rem; }
+}

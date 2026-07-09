@@ -1,0 +1,11 @@
+cv-src/*.aux
+cv-src/*.log
+cv-src/*.out
+cv-src/*.bbl
+cv-src/*.bcf
+cv-src/*.blg
+cv-src/*.fls
+cv-src/*.fdb_latexmk
+cv-src/*.run.xml
+cv-src/*.pdf
+.DS_Store
