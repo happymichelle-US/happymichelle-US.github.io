@@ -136,6 +136,31 @@ h2 .kicker { color: var(--accent); }
 .entry .what strong { display: block; }
 .entry .what .org { color: var(--muted); font-size: 0.95rem; }
 
+/* research area cards */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.4rem;
+}
+.area {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: 7px;
+  padding: 0.9rem 1.05rem;
+}
+.area h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+.area p { margin: 0; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+
+/* publications stats line */
+.pub-stats {
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0.2rem 0 0;
+}
+
 /* research interests chips */
 .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
 .chips li {
