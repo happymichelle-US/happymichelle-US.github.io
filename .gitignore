@@ -9,3 +9,6 @@ cv-src/*.fdb_latexmk
 cv-src/*.run.xml
 cv-src/*.pdf
 .DS_Store
+
+# LaTeX build byproduct
+cv-src/comment.cut
